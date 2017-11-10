@@ -1,0 +1,2 @@
+這個是用來練習git的repository
+你可以用來來練習上code 了解過程
